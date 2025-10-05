@@ -1,0 +1,417 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buddy's Beautiful Lawns - Landscaping & Lawn Care</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom font import for a professional look */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        /* Custom utility for the main green color */
+        .buddy-green {
+            background-color: #22c55e; /* Tailwind green-500 */
+        }
+        .text-buddy-green {
+            color: #22c55e;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-extrabold text-buddy-green tracking-tight">
+                Buddy's <span class="text-gray-800">Beautiful Lawns</span>
+            </a>
+            <nav class="hidden md:flex space-x-8 font-medium">
+                <a href="#services" class="hover:text-buddy-green transition duration-300">Services</a>
+                <a href="#work" class="hover:text-buddy-green transition duration-300">Our Work</a>
+                <a href="#testimonials" class="hover:text-buddy-green transition duration-300">Testimonials</a>
+                <a href="#estimate" class="text-white buddy-green px-4 py-2 rounded-lg hover:bg-green-700 transition duration-300 shadow-lg">Free Estimate</a>
+            </nav>
+            <!-- Mobile Menu Placeholder (Not fully implemented, but sets the pattern) -->
+            <button class="md:hidden text-gray-600 hover:text-buddy-green text-2xl">
+                &#9776; <!-- Hamburger Icon -->
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-gray-900 text-white" style="background-image: url('https://placehold.co/1200x600/10b981/ffffff?text=Lawn+Care+Background'); background-size: cover; background-position: center;">
+        <!-- Overlay for better text readability -->
+        <div class="absolute inset-0 bg-gray-900 opacity-70"></div> 
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-32 text-center">
+            <p class="text-xl font-semibold mb-3 text-green-400">Pender & New Hanover County's Trusted Landscapers</p>
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight">
+                Let Buddy <span class="text-buddy-green">Manscape</span> Your Lawn Today.
+            </h1>
+            <p class="text-xl md:text-2xl mb-10 max-w-3xl mx-auto">
+                We cover everything from simple residential lawn maintenance to full commercial design, because **no job is too big or too small.**
+            </p>
+            <a href="#estimate" class="inline-block buddy-green text-white text-xl font-bold px-10 py-4 rounded-xl shadow-2xl transition duration-300 transform hover:scale-105 hover:bg-green-700">
+                Request Your FREE Estimate Today &rarr;
+            </a>
+        </div>
+    </section>
+
+    <!-- Services Section (Main Residential/Commercial Cards) -->
+    <section id="services" class="pt-16 md:pt-24 pb-8 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold mb-4">Our Core Landscaping Services</h2>
+            <p class="text-xl text-gray-600 mb-12 max-w-3xl mx-auto">Reliable, high-quality service tailored for every property type in our community.</p>
+
+            <div class="grid md:grid-cols-2 gap-10">
+                <!-- Residential Card -->
+                <div class="p-8 bg-gray-100 rounded-2xl shadow-xl transition duration-300 hover:shadow-2xl hover:border-buddy-green border-4 border-transparent">
+                    <div class="buddy-green w-14 h-14 mx-auto rounded-full flex items-center justify-center mb-4 text-white text-3xl font-bold">&#x2302;</div>
+                    <h3 class="text-3xl font-bold text-gray-900 mb-4">Residential Lawn Care</h3>
+                    <p class="text-gray-600 mb-6">
+                        Enjoy your weekends again! We offer comprehensive services to keep your home's lawn and garden pristine, beautiful, and healthy year-round.
+                    </p>
+                    <a href="#estimate" class="text-buddy-green font-semibold hover:underline">Learn More &rarr;</a>
+                </div>
+
+                <!-- Commercial Card -->
+                <div class="p-8 bg-gray-100 rounded-2xl shadow-xl transition duration-300 hover:shadow-2xl hover:border-buddy-green border-4 border-transparent">
+                    <div class="buddy-green w-14 h-14 mx-auto rounded-full flex items-center justify-center mb-4 text-white text-3xl font-bold">&#9733;</div>
+                    <h3 class="text-3xl font-bold text-gray-900 mb-4">Commercial Landscaping</h3>
+                    <p class="text-gray-600 mb-6">
+                        Maintain a professional, inviting appearance for your business or property complex. We handle large-scale maintenance and new installations.
+                    </p>
+                    <a href="#estimate" class="text-buddy-green font-semibold hover:underline">Learn More &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Service Breakdown -->
+    <section class="py-12 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-3xl font-bold text-center text-gray-800 mb-8">Comprehensive Service Breakdown</h3>
+            <div class="grid md:grid-cols-3 gap-8 text-left">
+                <!-- Maintenance -->
+                <div class="p-6 rounded-lg bg-white shadow-md">
+                    <h4 class="text-xl font-bold text-buddy-green mb-3">Routine Maintenance</h4>
+                    <ul class="space-y-2 text-gray-700 text-sm">
+                        <li>Weekly/Bi-weekly Mowing & Edging</li>
+                        <li>Trimming and Pruning of Shrubs/Hedges</li>
+                        <li>Seasonal Yard Clean-ups (Spring/Fall)</li>
+                        <li>Leaf and Debris Removal</li>
+                    </ul>
+                </div>
+                <!-- Enhancements -->
+                <div class="p-6 rounded-lg bg-white shadow-md">
+                    <h4 class="text-xl font-bold text-buddy-green mb-3">Landscape Enhancements</h4>
+                    <ul class="space-y-2 text-gray-700 text-sm">
+                        <li>Custom Flower Bed Design & Planting</li>
+                        <li>Mulch & Pine Straw Installation</li>
+                        <li>Sod Installation & Repair</li>
+                        <li>Landscape Lighting Installation</li>
+                    </ul>
+                </div>
+                <!-- Design & Hardscapes -->
+                <div class="p-6 rounded-lg bg-white shadow-md">
+                    <h4 class="text-xl font-bold text-buddy-green mb-3">Design & Hardscapes</h4>
+                    <ul class="space-y-2 text-gray-700 text-sm">
+                        <li>Full Landscape Design Consultations</li>
+                        <li>Retaining Walls and Walkways</li>
+                        <li>Small Patio Installation (Pavers)</li>
+                        <li>Drainage Solutions</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Work / Gallery Section -->
+    <section id="work" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold mb-4 text-gray-900">Our Recent Projects</h2>
+            <p class="text-xl text-gray-600 mb-12 max-w-3xl mx-auto">A glimpse into the quality and detail Buddy's team delivers across residential and commercial properties.</p>
+
+            <div class="grid md:grid-cols-3 gap-4">
+                <div class="rounded-xl overflow-hidden shadow-xl transform hover:scale-[1.02] transition duration-300">
+                    <img src="https://placehold.co/600x400/34d399/ffffff?text=Residential+Curb+Appeal" alt="Residential landscaping work with flowers and mulch" class="w-full h-auto object-cover">
+                </div>
+                <div class="rounded-xl overflow-hidden shadow-xl transform hover:scale-[1.02] transition duration-300">
+                    <img src="https://placehold.co/600x400/34d399/ffffff?text=Commercial+Maintenance" alt="Commercial property lawn care and edging" class="w-full h-auto object-cover">
+                </div>
+                <div class="rounded-xl overflow-hidden shadow-xl transform hover:scale-[1.02] transition duration-300">
+                    <img src="https://placehold.co/600x400/34d399/ffffff?text=Backyard+Design+%2B+Patio" alt="Backyard design with new patio installation" class="w-full h-auto object-cover">
+                </div>
+            </div>
+
+            <a href="#estimate" class="inline-block buddy-green text-white font-bold px-8 py-3 rounded-xl shadow-lg mt-12 hover:bg-green-700 transition duration-300">
+                Start Planning Your Project
+            </a>
+        </div>
+    </section>
+    
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-16 md:py-24 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold mb-4 text-gray-900">Hear From Our Happy Customers</h2>
+            <p class="text-xl text-gray-600 mb-12 max-w-3xl mx-auto">We take pride in every yard we touch in Pender and New Hanover Counties.</p>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-buddy-green flex flex-col justify-between h-full">
+                    <p class="italic text-gray-700 mb-4">"Buddy's team handles our HOA maintenance and they are flawless. Always professional, punctual, and the grounds have never looked better. Highly recommend for any commercial job."</p>
+                    <div class="text-sm font-semibold text-gray-900 mt-2">
+                        — Sarah L., HOA President (Wilmington, NC)
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-buddy-green flex flex-col justify-between h-full">
+                    <p class="italic text-gray-700 mb-4">"We needed a full backyard overhaul with new sod and a small patio. The Project Idea Generator was actually helpful! The work was finished ahead of schedule and looks fantastic. True craftsmen."</p>
+                    <div class="text-sm font-semibold text-gray-900 mt-2">
+                        — James P., Residential Client (Hampstead, NC)
+                    </div>
+                </div>
+                <!-- Testimonial 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-buddy-green flex flex-col justify-between h-full">
+                    <p class="italic text-gray-700 mb-4">"Our retail center demands immaculate curb appeal. Buddy's Beautiful Lawns delivers every time. Their seasonal planting advice is always spot on, keeping us looking fresh."</p>
+                    <div class="text-sm font-semibold text-gray-900 mt-2">
+                        — Michelle R., Property Manager (Leland, NC)
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Area Section -->
+    <section id="area" class="py-16 bg-gray-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold mb-4 text-green-400">Serving Your Local Community</h2>
+            <p class="text-xl mb-6">
+                We are proud to serve all of Pender County and New Hanover County, ensuring personalized, fast service wherever you are located.
+            </p>
+            <p class="text-lg font-semibold text-gray-300">Wilmington, Leland, Hampstead, Surf City, Holly Ridge, and surrounding areas.</p>
+        </div>
+    </section>
+
+    <!-- Free Estimate Request Form -->
+    <section id="estimate" class="py-16 md:py-24 bg-gray-50">
+        <div class="max-w-xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="p-8 md:p-10 bg-white rounded-3xl shadow-2xl border-t-8 border-buddy-green">
+                <h2 class="text-3xl font-extrabold text-center mb-2">Get Your Free Estimate</h2>
+                <p class="text-center text-gray-600 mb-8">Fill out the form below and Buddy will be in touch within 24 hours.</p>
+
+                <form id="estimateForm" action="javascript:void(0);" onsubmit="handleSubmit(event)" class="space-y-6">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Full Name</label>
+                        <input type="text" id="name" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-buddy-green focus:border-buddy-green transition duration-200">
+                    </div>
+                    
+                    <div>
+                        <label for="contact" class="block text-sm font-medium text-gray-700 mb-1">Email or Phone Number</label>
+                        <input type="text" id="contact" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-buddy-green focus:border-buddy-green transition duration-200">
+                    </div>
+                    
+                    <div>
+                        <label for="address" class="block text-sm font-medium text-gray-700 mb-1">Service Address</label>
+                        <input type="text" id="address" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-buddy-green focus:border-buddy-green transition duration-200">
+                    </div>
+
+                    <!-- LLM Project Assistant Feature -->
+                    <div class="border border-green-300 p-4 rounded-xl bg-green-50/70">
+                        <h3 class="font-semibold text-lg text-gray-800 mb-2 flex items-center">
+                            ✨ Project Idea Generator
+                        </h3>
+                        <p class="text-sm text-gray-600 mb-3">
+                            Need help describing your project? Enter 2-3 keywords (e.g., "privacy hedge", "outdoor kitchen", "low maintenance").
+                        </p>
+                        <div class="flex space-x-2">
+                            <input type="text" id="keywordsInput" placeholder="e.g., flowers, lighting, backyard" class="flex-grow px-3 py-2 border border-green-300 rounded-lg focus:ring-buddy-green focus:border-buddy-green transition duration-200 text-sm">
+                            <button type="button" onclick="generateProjectDescription()" id="generateBtn" class="bg-green-600 text-white font-bold py-2 px-4 rounded-lg hover:bg-green-700 transition duration-300 flex items-center shadow-md disabled:opacity-50">
+                                <span id="btnText">✨ Draft Description</span>
+                            </button>
+                        </div>
+                        <div id="loadingIndicator" class="hidden mt-3 text-sm text-green-700 font-medium">
+                            Generating professional description...
+                        </div>
+                        <div id="errorAlert" class="hidden mt-3 p-2 bg-red-100 border border-red-400 text-red-700 rounded-lg text-sm">
+                            An error occurred. Please try again or type manually.
+                        </div>
+                    </div>
+                    <!-- End LLM Project Assistant Feature -->
+                    
+                    <div>
+                        <label for="jobDetails" class="block text-sm font-medium text-gray-700 mb-1">Tell Us About Your Project (No job too big or small!)</label>
+                        <textarea id="jobDetails" rows="4" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-buddy-green focus:border-buddy-green transition duration-200"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="w-full buddy-green text-white font-bold py-3 rounded-xl shadow-lg hover:bg-green-700 transition duration-300 transform hover:scale-[1.01]">
+                        Submit Estimate Request
+                    </button>
+                    <p id="successMessage" class="hidden text-center text-lg text-buddy-green font-semibold mt-4 p-3 bg-green-50 rounded-lg border border-buddy-green">
+                        &#10003; Thank you! Your request has been sent. Buddy will be in touch soon!
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h3 class="text-2xl font-bold text-buddy-green mb-3">Buddy's Beautiful Lawns</h3>
+            <p class="text-sm mb-4">
+                Serving Pender & New Hanover Counties with passion and professionalism. Residential & Commercial Services.
+            </p>
+            <div class="space-x-4 mb-4 text-sm">
+                <span>(910) 555-LAWN</span> <!-- Placeholder Phone -->
+                <span>|</span>
+                <a href="mailto:info@buddyslawns.com" class="hover:text-buddy-green transition duration-300">info@buddyslawns.com</a> <!-- Placeholder Email -->
+            </div>
+            <p class="text-xs mt-6">&copy; 2024 Buddy's Beautiful Lawns. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Form Handling and Gemini API -->
+    <script>
+        const API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent";
+        const API_KEY = ""; // Provided by the environment
+
+        // Helper function for UI state management
+        function updateUI(isLoading, error = false) {
+            const btn = document.getElementById('generateBtn');
+            const btnText = document.getElementById('btnText');
+            const loadingIndicator = document.getElementById('loadingIndicator');
+            const errorAlert = document.getElementById('errorAlert');
+
+            btn.disabled = isLoading;
+            loadingIndicator.classList.toggle('hidden', !isLoading);
+            btnText.textContent = isLoading ? 'Generating...' : '✨ Draft Description';
+            errorAlert.classList.toggle('hidden', !error);
+        }
+
+        // Exponential backoff fetch utility
+        async function fetchWithRetries(url, options, maxRetries = 3) {
+            for (let attempt = 0; attempt < maxRetries; attempt++) {
+                try {
+                    const response = await fetch(url, options);
+                    if (response.status === 429 && attempt < maxRetries - 1) {
+                        // Rate limit error, wait and retry
+                        const delay = Math.pow(2, attempt) * 1000 + Math.random() * 1000;
+                        await new Promise(resolve => setTimeout(resolve, delay));
+                        continue;
+                    }
+                    if (!response.ok) {
+                        throw new Error(`HTTP error! status: ${response.status}`);
+                    }
+                    return response;
+                } catch (error) {
+                    if (attempt === maxRetries - 1) throw error;
+                    // Wait before retrying on general fetch errors
+                    const delay = Math.pow(2, attempt) * 1000 + Math.random() * 1000;
+                    await new Promise(resolve => setTimeout(resolve, delay));
+                }
+            }
+        }
+
+
+        // Gemini API function to generate the project description
+        async function generateProjectDescription() {
+            const keywordsInput = document.getElementById('keywordsInput');
+            const jobDetails = document.getElementById('jobDetails');
+            const keywords = keywordsInput.value.trim();
+
+            if (!keywords) {
+                // Using a non-alert custom message in a real environment is preferred.
+                // For this example, we'll log an error to the console.
+                console.error('Please enter a few keywords first.'); 
+                return;
+            }
+
+            updateUI(true); // Start loading state
+
+            const systemPrompt = `You are a professional landscape and lawn care copywriter for 'Buddy's Beautiful Lawns' in coastal North Carolina. Your task is to take a customer's short keywords and turn them into a clear, professional, single-paragraph project description for a service estimate. Be enthusiastic and descriptive, focusing on the customer's goal and the desired outcome (e.g., curb appeal, maintenance, functionality). Keep it under 100 words.`;
+            
+            const userQuery = `Keywords provided by customer: "${keywords}". Please draft a professional landscaping project description based on these needs.`;
+
+            const payload = {
+                contents: [{ parts: [{ text: userQuery }] }],
+                systemInstruction: { parts: [{ text: systemPrompt }] },
+            };
+
+            const url = `${API_URL}?key=${API_KEY}`;
+
+            try {
+                const response = await fetchWithRetries(url, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                const result = await response.json();
+                const text = result.candidates?.[0]?.content?.parts?.[0]?.text;
+
+                if (text) {
+                    // Update the job details textarea
+                    jobDetails.value = text;
+                    jobDetails.focus();
+                    // Optionally scroll to the job details area
+                    jobDetails.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    updateUI(false); // Stop loading state
+                } else {
+                    console.error("Gemini API returned no text:", result);
+                    updateUI(false, true); // Stop loading and show error
+                }
+
+            } catch (error) {
+                console.error("API Fetch Error:", error);
+                updateUI(false, true); // Stop loading and show error
+            }
+        }
+        
+        // Original form submission handler
+        function handleSubmit(event) {
+            // Prevent default form submission (since this is client-side only)
+            event.preventDefault();
+
+            // Get form elements
+            const name = document.getElementById('name').value;
+            const contact = document.getElementById('contact').value;
+            const address = document.getElementById('address').value;
+            const jobDetails = document.getElementById('jobDetails').value;
+            const form = document.getElementById('estimateForm');
+            const successMessage = document.getElementById('successMessage');
+
+            // In a real application, you would send this data to a server here.
+            console.log("--- Estimate Request Submitted ---");
+            console.log("Name:", name);
+            console.log("Contact:", contact);
+            console.log("Address:", address);
+            console.log("Details:", jobDetails);
+            console.log("----------------------------------");
+
+            // 1. Hide the form inputs
+            const inputs = form.querySelectorAll('input, textarea, button[type="submit"]');
+            inputs.forEach(input => {
+                // Hide or disable fields and buttons
+                if (input.type !== 'hidden') {
+                    input.style.display = 'none';
+                }
+            });
+
+            // 2. Show the success message
+            successMessage.classList.remove('hidden');
+
+            // Optional: Scroll to the message
+            successMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+            // In a real application, you might use fetch() here:
+            /* ... (omitted fetch example from original code) ... */
+        }
+    </script>
+</body>
+</html>
